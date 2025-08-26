@@ -2,6 +2,7 @@
 
 namespace Cheesegrits\FilamentPhoneNumbers\Commands;
 
+use Throwable;
 use Brick\PhoneNumber\PhoneNumberFormat;
 use Cheesegrits\FilamentPhoneNumbers\Support\PhoneHelper;
 use Illuminate\Console\Command;
@@ -50,10 +51,10 @@ class FilamentPhoneNumbersCommand extends Command
             /** @noinspection PhpUnusedLocalVariableInspection */
             $model = new ('\\App\\Models\\' . $modelName)();
             $modelName = '\\App\\Models\\' . $modelName;
-        } catch (\Throwable) {
+        } catch (Throwable) {
             try {
                 $model = new $modelName;
-            } catch (\Throwable) {
+            } catch (Throwable) {
                 echo "Can't find class $modelName or \\App\\Models\\$modelName\n";
 
                 return static::INVALID;

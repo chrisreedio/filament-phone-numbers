@@ -2,6 +2,7 @@
 
 namespace Cheesegrits\FilamentPhoneNumbers\Forms\Components;
 
+use Filament\Forms\Components\TextInput;
 use Brick\PhoneNumber\PhoneNumberFormat;
 use Cheesegrits\FilamentPhoneNumbers\Models\Country;
 use Cheesegrits\FilamentPhoneNumbers\Support\PhoneHelper;
@@ -9,7 +10,7 @@ use Closure;
 use Filament\Forms;
 use Filament\Support\RawJs;
 
-class PhoneNumber extends Forms\Components\TextInput
+class PhoneNumber extends TextInput
 {
     protected PhoneNumberFormat | Closure | null $databaseFormat = null;
 

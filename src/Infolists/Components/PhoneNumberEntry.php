@@ -2,12 +2,13 @@
 
 namespace Cheesegrits\FilamentPhoneNumbers\Infolists\Components;
 
+use Filament\Infolists\Components\TextEntry;
 use Brick\PhoneNumber\PhoneNumberFormat;
 use Cheesegrits\FilamentPhoneNumbers\Support\PhoneHelper;
 use Closure;
 use Filament\Infolists\Components;
 
-class PhoneNumberEntry extends Components\TextEntry
+class PhoneNumberEntry extends TextEntry
 {
     protected PhoneNumberFormat | Closure | null $displayFormat = null;
 
